@@ -6,7 +6,7 @@
 </div>
 
 <p align="center">
-  <img src="./assets/profile-banner.gif" width="100%" alt="Phi hành gia lơ lửng bên trạm vũ trụ, nhìn về Trái Đất" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Long Lou — Learning, Building, Exploring" />
 </p>
 
 
