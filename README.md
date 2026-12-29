@@ -9,9 +9,6 @@
   <img src="./assets/profile-banner.gif" width="100%" alt="Phi hành gia lơ lửng bên trạm vũ trụ, nhìn về Trái Đất" />
 </p>
 
-<p align="center">
-  <img src="./assets/profile-banner.gif" width="100%" alt="Phi hành gia lơ lửng bên trạm vũ trụ, nhìn về Trái Đất" />
-</p>
 
 ## Một chút về mình
 
