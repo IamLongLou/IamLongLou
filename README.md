@@ -1,7 +1,4 @@
-<a href="https://github.com/IamLongLou"><img src="https://raw.githubusercontent.com/IamLongLou/IamLongLou/main/assets/profile-banner-space.gif" width="100%" alt="Banner không gian động của Long Lou"></a>
-
-<h1 align="center">Long Lou</h1>
-<p align="center">📍 Hà Nội, Việt Nam</p>
+<a href="https://github.com/IamLongLou"><img src="assets/hero.gif" width="100%" alt="Long Lou, Hà Nội, Việt Nam"></a>
 
 <p align="center">Mình làm code tự do, học Công nghệ thông tin và xây dự án để thực hành phần mềm, AI/Agents.</p>
 
