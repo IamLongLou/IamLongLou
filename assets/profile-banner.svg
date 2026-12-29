@@ -1,60 +1,86 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
-<title id="title">Long Lou — Exploring the universe of code</title>
-<desc id="desc">Animated space banner with a floating astronaut, twinkling stars and Earth.</desc>
+<title id="title">Long Lou — Space exploration</title>
+<desc id="desc">Cinematic deep-space scene with the glowing Earth, a spacewalking astronaut and an orbital station, animated stars and drifting motion.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071326"/><stop offset=".55" stop-color="#101d3a"/><stop offset="1" stop-color="#241b3d"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#4389c9" stop-opacity=".42"/><stop offset="1" stop-color="#4389c9" stop-opacity="0"/></radialGradient>
- <linearGradient id="earth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8ce4ff"/><stop offset=".45" stop-color="#2878ba"/><stop offset="1" stop-color="#142e68"/></linearGradient>
- <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#9eacc7"/></linearGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+ <radialGradient id="space"><stop stop-color="#0b1930"/><stop offset=".7" stop-color="#030914"/><stop offset="1" stop-color="#01040b"/></radialGradient>
+ <radialGradient id="atmo"><stop offset=".72" stop-color="#14558e"/><stop offset=".91" stop-color="#2e9be2"/><stop offset="1" stop-color="#bceeff"/></radialGradient>
+ <linearGradient id="ocean" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#153e70"/><stop offset=".5" stop-color="#071a36"/><stop offset="1" stop-color="#020b1d"/></linearGradient>
+ <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f4e9"/><stop offset=".5" stop-color="#aeb8c0"/><stop offset="1" stop-color="#596879"/></linearGradient>
+ <linearGradient id="metal"><stop stop-color="#d7e1e8"/><stop offset=".45" stop-color="#647789"/><stop offset="1" stop-color="#202d3d"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="15"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="earthclip"><circle cx="280" cy="540" r="410"/></clipPath>
 </defs>
-<rect width="1600" height="520" rx="28" fill="url(#bg)"/>
-<circle cx="1180" cy="250" r="300" fill="url(#glow)" filter="url(#blur)"/>
-<g fill="#fff">
- <circle cx="90" cy="75" r="2"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
- <circle cx="230" cy="145" r="1.5"><animate attributeName="opacity" values="1;.2;1" dur="3.6s" repeatCount="indefinite"/></circle>
- <circle cx="390" cy="60" r="2"><animate attributeName="opacity" values=".3;1;.3" dur="2.2s" repeatCount="indefinite"/></circle>
- <circle cx="540" cy="210" r="1.4"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
- <circle cx="700" cy="90" r="1.7"><animate attributeName="opacity" values=".2;1;.2" dur="3.1s" repeatCount="indefinite"/></circle>
- <circle cx="850" cy="165" r="1.2"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" repeatCount="indefinite"/></circle>
- <circle cx="1000" cy="70" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3.7s" repeatCount="indefinite"/></circle>
- <circle cx="1450" cy="80" r="1.8"><animate attributeName="opacity" values="1;.25;1" dur="2.9s" repeatCount="indefinite"/></circle>
- <circle cx="1510" cy="360" r="1.5"><animate attributeName="opacity" values=".2;1;.2" dur="3.3s" repeatCount="indefinite"/></circle>
- <circle cx="930" cy="420" r="1.6"><animate attributeName="opacity" values="1;.2;1" dur="4.1s" repeatCount="indefinite"/></circle>
- <circle cx="300" cy="410" r="1.5"><animate attributeName="opacity" values=".2;1;.2" dur="2.6s" repeatCount="indefinite"/></circle>
- <circle cx="80" cy="330" r="1.2"><animate attributeName="opacity" values="1;.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
+<rect width="1600" height="520" fill="url(#space)"/>
+<ellipse cx="270" cy="520" rx="490" ry="170" fill="#247fc3" opacity=".15" filter="url(#soft)"/>
+<g fill="#eaf6ff">
+ <circle cx="70" cy="42" r="2"/><circle cx="147" cy="103" r="1.3"/><circle cx="235" cy="35" r="1.6"/><circle cx="360" cy="75" r="1.4"/><circle cx="470" cy="28" r="1.8"/><circle cx="555" cy="112" r="1.2"/><circle cx="650" cy="46" r="1.5"/><circle cx="770" cy="90" r="1.8"/><circle cx="900" cy="35" r="1.3"/><circle cx="1045" cy="78" r="1.7"/><circle cx="1170" cy="25" r="1.2"/><circle cx="1280" cy="95" r="1.6"/><circle cx="1460" cy="55" r="1.5"/><circle cx="1540" cy="145" r="1.8"/><circle cx="680" cy="225" r="1.1"/><circle cx="1000" cy="190" r="1.2"/><circle cx="1350" cy="260" r="1.3"/><circle cx="820" cy="430" r="1.5"/>
+ <circle cx="70" cy="42" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+ <circle cx="470" cy="28" r="2"><animate attributeName="opacity" values="1;.25;1" dur="3.1s" repeatCount="indefinite"/></circle>
+ <circle cx="900" cy="35" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+ <circle cx="1460" cy="55" r="2"><animate attributeName="opacity" values="1;.2;1" dur="3.5s" repeatCount="indefinite"/></circle>
 </g>
-<g opacity=".65" stroke="#8bb9e9" fill="none"><path d="M70 260h260" stroke-width="1"/><path d="M90 270h150" stroke-width="1" opacity=".5"/><path d="M1260 105h95" stroke-width="1"/><path d="M1300 115h55" stroke-width="1" opacity=".5"/></g>
-<circle cx="1280" cy="310" r="178" fill="url(#earth)" stroke="#a5e9ff" stroke-opacity=".65" stroke-width="3"/>
-<g>
- <path d="M1130 225q55-65 112-30t78 3q-18 55-66 60t-55 55q-53 12-69-32zM1260 350q45-44 83-17t45 56q-48 61-112 45zM1375 205q44 16 54 57l-48 29-37-37z" fill="#8ed7b2" opacity=".72"/>
- <path d="M1110 275q-25 130 91 190" stroke="#d8f7ff" stroke-width="12" opacity=".32" fill="none"/>
- <animateTransform attributeName="transform" type="rotate" values="-1 1280 310;1 1280 310;-1 1280 310" dur="18s" repeatCount="indefinite"/>
+<g stroke="#dceeff" stroke-width="2" opacity=".7"><path d="M110 185v16m-8-8h16"/><path d="M725 150v14m-7-7h14"/><path d="M1080 130v18m-9-9h18"/></g>
+<!-- Earth horizon and night-side planet -->
+<circle cx="280" cy="540" r="420" fill="url(#atmo)" opacity=".95"/>
+<circle cx="280" cy="540" r="408" fill="url(#ocean)"/>
+<g clip-path="url(#earthclip)">
+ <path d="M-100 245q70-70 155-35t110 5q30 40 92 22t85 36q-25 42-78 44t-88 58q-78 30-126-13t-150 5z" fill="#628b7b" opacity=".8"/>
+ <path d="M170 280q70-42 120-12t45 60q-42 45-93 31t-91 8q-30-42 19-87zM380 380q66-30 112 12t18 75q-61 30-104-5t-26-82zM-30 420q50-45 108-10t36 85q-70 40-132-8z" fill="#779a82" opacity=".75"/>
+ <g fill="none" stroke="#ffc66b" stroke-width="2" opacity=".75">
+ <path d="M10 350q90 35 170 5t160 30M30 410q95-35 185 0t160 5M-10 475q100-25 180 12t170-3M100 300q65 30 125 5t110 20"/>
+ </g>
+ <g fill="#ffd68a">
+ <circle cx="110" cy="360" r="2"/><circle cx="170" cy="390" r="2.3"/><circle cx="245" cy="345" r="1.8"/><circle cx="315" cy="420" r="2"/><circle cx="395" cy="390" r="2.2"/><circle cx="70" cy="450" r="1.8"/><circle cx="210" cy="470" r="2.1"/><circle cx="350" cy="485" r="1.7"/><circle cx="440" cy="450" r="1.8"/>
+ </g>
+ <path d="M-80 290q170-90 370-35t360 5" fill="none" stroke="#e5f7ff" stroke-width="15" opacity=".22" filter="url(#soft)"/>
 </g>
-<ellipse cx="1280" cy="310" rx="198" ry="178" fill="none" stroke="#8edfff" stroke-opacity=".2" stroke-width="18"/>
-<g transform="translate(1010 250) rotate(-18)">
+<path d="M-70 270q190-115 390-65t365 8" fill="none" stroke="#a9e4ff" stroke-width="4" opacity=".8" filter="url(#glow)"/>
+<!-- Orbital station on the right -->
+<g transform="translate(1390 155) rotate(-18)">
  <g>
-  <path d="M-38 20l-72 42 18 22 83-28M38 20l72 42-18 22-83-28" fill="#8798b8" stroke="#d8e2f4" stroke-width="5"/>
-  <rect x="-48" y="-8" width="96" height="125" rx="40" fill="url(#suit)" stroke="#e7f0ff" stroke-width="5"/>
-  <circle cy="-42" r="58" fill="url(#suit)" stroke="#e7f0ff" stroke-width="6"/>
-  <ellipse cy="-43" rx="39" ry="31" fill="#152947" stroke="#79d7f4" stroke-width="5"/>
-  <path d="M-25-47q25-20 50 0" stroke="#8be4ff" stroke-width="4" fill="none" opacity=".8"/>
-  <rect x="-22" y="30" width="44" height="30" rx="8" fill="#263d60"/>
-  <path d="M-38 78l-38 53 20 13 52-42M38 78l38 53-20 13-52-42" fill="#b8c5da" stroke="#e7f0ff" stroke-width="5"/>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -13;0 0;0 9;0 0" dur="6s" repeatCount="indefinite"/>
+  <path d="M-105-25h-160v-8h160zM105-25h160v8H105z" fill="#aebdca"/>
+  <g fill="#142d4a" stroke="#9eb7cf" stroke-width="3">
+   <path d="M-260-82h150v100h-150zM110-82h150v100H110z"/>
+   <path d="M-245-70h120v76h-120zM125-70h120v76H125z"/>
+   <path d="M-185-82v100m38-100v100m-113-50h150M185-82v100m38-100v100m-113-50h150" fill="none" stroke="#5b83a8" stroke-width="2"/>
+  </g>
+  <rect x="-108" y="-48" width="216" height="60" rx="10" fill="url(#metal)" stroke="#d7e4eb" stroke-width="3"/>
+  <rect x="-38" y="-77" width="76" height="118" rx="13" fill="url(#metal)" stroke="#d7e4eb" stroke-width="3"/>
+  <rect x="-23" y="-94" width="46" height="24" rx="5" fill="#d9e1e5"/>
+  <path d="M-90-17h180M-72-36v38m144-38v38" stroke="#f4c77c" stroke-width="3"/>
+  <circle cx="0" cy="-17" r="15" fill="#283f53" stroke="#d5e0e8" stroke-width="4"/>
+  <animateTransform attributeName="transform" type="rotate" values="-1 0 0;1 0 0;-1 0 0" dur="9s" repeatCount="indefinite"/>
  </g>
 </g>
-<g fill="#dceaff" font-family="Segoe UI,Arial,sans-serif">
- <text x="112" y="205" font-size="26" letter-spacing="7" fill="#8fc9ee">HELLO, WORLD</text>
- <text x="105" y="292" font-size="88" font-weight="700" letter-spacing="-2">Long Lou</text>
- <text x="112" y="350" font-size="28" fill="#b8c8e2">Learning · Building · Exploring</text>
- <text x="112" y="405" font-size="20" fill="#8198bb">Hà Nội, Việt Nam</text>
+<!-- tether -->
+<path d="M1040 300Q1160 370 1280 350T1390 260" fill="none" stroke="#b7c4d0" stroke-width="2" opacity=".65" stroke-dasharray="5 5"/>
+<!-- astronaut, gently drifting -->
+<g transform="translate(900 270) rotate(-17)">
+ <g>
+  <path d="M-35 5l-95 45-14-16 85-72M35 5l88 60 17-17-82-85" fill="url(#suit)" stroke="#d9e1e4" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M-35 62l-53 87 24 15 76-82M35 62l42 94 27-9-20-112" fill="url(#suit)" stroke="#d9e1e4" stroke-width="9" stroke-linejoin="round"/>
+  <rect x="-52" y="-18" width="104" height="125" rx="35" fill="url(#suit)" stroke="#e8edf0" stroke-width="6"/>
+  <rect x="-31" y="18" width="62" height="48" rx="8" fill="#344b5d" stroke="#d5e1e5" stroke-width="4"/>
+  <path d="M-18 30h36M-18 42h36" stroke="#e2b76e" stroke-width="3"/>
+  <circle cy="-55" r="57" fill="url(#suit)" stroke="#e8edf0" stroke-width="7"/>
+  <ellipse cy="-56" rx="39" ry="32" fill="#101c2c" stroke="#b9d4e2" stroke-width="6"/>
+  <path d="M-26-62q25-22 52 0" fill="none" stroke="#e0f2fa" stroke-width="3" opacity=".8"/>
+  <path d="M-42-12l-18 25m102-25 18 25" stroke="#e6edf0" stroke-width="5"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0;0 8;0 0" dur="5.5s" repeatCount="indefinite"/>
+ </g>
 </g>
-<path d="M112 435h340" stroke="#6dd5ed" stroke-width="3" stroke-linecap="round" opacity=".8"/>
-<circle cx="470" cy="435" r="4" fill="#6dd5ed"/>
-<g opacity="0">
- <path d="M0 0l80 -24" stroke="#d9f7ff" stroke-width="3" stroke-linecap="round"/>
- <animateTransform attributeName="transform" type="translate" values="500 80;1050 390" dur="7s" repeatCount="indefinite"/>
- <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.15;.2;.28;1" dur="7s" repeatCount="indefinite"/>
+<!-- small distant satellite -->
+<g transform="translate(650 135) rotate(25)" opacity=".8">
+ <path d="M-65-20h130v40H-65z" fill="#344b63" stroke="#c2d4df" stroke-width="3"/>
+ <path d="M-150-45h75v90h-75zM75-45h75v90H75z" fill="#122c4b" stroke="#7e9db9" stroke-width="3"/>
+ <path d="M-130-45v90m28-90v90m28-90v90M100-45v90m28-90v90" stroke="#6d91b1" stroke-width="2"/>
+ <circle r="24" fill="url(#metal)" stroke="#d7e1e8" stroke-width="3"/>
+</g>
+<!-- restrained profile identity in open dark sky -->
+<g font-family="Segoe UI,Arial,sans-serif" fill="#e8f4ff">
+ <text x="72" y="68" font-size="18" letter-spacing="5" opacity=".82">LONG LOU</text>
+ <path d="M72 84h125" stroke="#7dcfff" stroke-width="2" opacity=".8"/>
+ <text x="72" y="115" font-size="13" letter-spacing="2" fill="#a8c4dc">LEARNING · BUILDING · EXPLORING</text>
 </g>
 </svg>
