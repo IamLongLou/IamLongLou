@@ -5,11 +5,9 @@
   <p>Mình học bằng cách xây dựng dự án thực tế và tìm hiểu cách làm phần mềm cùng AI/Agents.</p>
 </div>
 
-<!-- Khi có file assets/profile-banner.gif, bỏ comment dòng dưới để thêm banner động.
 <p align="center">
-  <img src="./assets/profile-banner.gif" width="100%" alt="Banner động của Long Lou" />
+  <img src="./assets/profile-banner.gif" width="100%" alt="Phi hành gia lơ lửng bên trạm vũ trụ, nhìn về Trái Đất" />
 </p>
--->
 
 ## Một chút về mình
 
