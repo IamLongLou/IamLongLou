@@ -7,6 +7,9 @@
 <br clear="right" />
 
 <div align="center">
+
+
+  
   <p>Mình làm code tự do, học Công nghệ thông tin và xây dự án để thực hành phần mềm, AI/Agents.</p>
   <p>💬 Chủ đề để hỏi mình ư? Hiện tại chưa có gì đặc biệt — mình vẫn đang học thêm mỗi ngày 😄</p>
   <p>
