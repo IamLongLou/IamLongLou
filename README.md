@@ -6,7 +6,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/IamLongLou/IamLongLou/main/assets/profile-banner.svg" width="100%" alt="Long Lou — Learning, Building, Exploring" />
+  <img src="https://raw.githubusercontent.com/IamLongLou/IamLongLou/main/assets/profile-banner-space.gif" width="100%" alt="Long Lou — Learning, Building, Exploring" />
 </p>
 
 
