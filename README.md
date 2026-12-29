@@ -1,16 +1,13 @@
-<table>
-  <tr>
-    <td width="140" align="center" valign="middle">
-      <img src="./assets/profile-banner.gif" width="120" height="80" alt="Phi hành gia lơ lửng bên trạm vũ trụ, nhìn về Trái Đất" />
-    </td>
-    <td valign="middle">
-      <h1>Xin chào, mình là Long Lou 👋</h1>
-      <p>📍 Hà Nội, Việt Nam</p>
-      <p>Lập trình viên tự do · Sinh viên Công nghệ thông tin</p>
-      <p>Mình học bằng cách xây dựng dự án thực tế và tìm hiểu cách làm phần mềm cùng AI/Agents.</p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <h1>Xin chào, mình là Long Lou 👋</h1>
+  <p>📍 Hà Nội, Việt Nam</p>
+  <p>Lập trình viên tự do · Sinh viên Công nghệ thông tin</p>
+  <p>Mình học bằng cách xây dựng dự án thực tế và tìm hiểu cách làm phần mềm cùng AI/Agents.</p>
+</div>
+
+<p align="center">
+  <img src="./assets/profile-banner.gif" width="100%" alt="Phi hành gia lơ lửng bên trạm vũ trụ, nhìn về Trái Đất" />
+</p>
 
 <p align="center">
   <img src="./assets/profile-banner.gif" width="100%" alt="Phi hành gia lơ lửng bên trạm vũ trụ, nhìn về Trái Đất" />
