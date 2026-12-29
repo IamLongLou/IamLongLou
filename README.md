@@ -1,14 +1,10 @@
-<table width="100%" border="0" cellspacing="0" cellpadding="0" style="border: 0;">
-  <tr style="border: 0;">
-    <td width="55%" valign="middle" style="border: 0;">
-      <h1>Long Lou</h1>
-      <p>📍 Hà Nội, Việt Nam</p>
-    </td>
-    <td width="45%" align="right" valign="middle" style="border: 0;">
-      <img src="https://raw.githubusercontent.com/IamLongLou/IamLongLou/main/assets/profile-banner-space.gif" width="100%" alt="Banner không gian động của Long Lou" />
-    </td>
-  </tr>
-</table>
+<img align="right" width="42%" src="https://raw.githubusercontent.com/IamLongLou/IamLongLou/main/assets/profile-banner-space.gif" alt="Banner không gian động của Long Lou" />
+
+# Long Lou
+
+📍 Hà Nội, Việt Nam
+
+<br clear="right" />
 
 <div align="center">
   <p>Mình làm code tự do, học Công nghệ thông tin và xây dự án để thực hành phần mềm, AI/Agents.</p>
