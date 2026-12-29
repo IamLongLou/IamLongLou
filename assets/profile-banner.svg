@@ -1,31 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
 <title id="title">Long Lou — Exploring the universe of code</title>
-<desc id="desc">A quiet cinematic space scene with Earth, stars and an astronaut, alongside the name Long Lou.</desc>
+<desc id="desc">Animated space banner with a floating astronaut, twinkling stars and Earth.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071326"/><stop offset=".55" stop-color="#101d3a"/><stop offset="1" stop-color="#241b3d"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#4389c9" stop-opacity=".42"/><stop offset="1" stop-color="#4389c9" stop-opacity="0"/></radialGradient>
-  <linearGradient id="earth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8ce4ff"/><stop offset=".45" stop-color="#2878ba"/><stop offset="1" stop-color="#142e68"/></linearGradient>
-  <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#9eacc7"/></linearGradient>
-  <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071326"/><stop offset=".55" stop-color="#101d3a"/><stop offset="1" stop-color="#241b3d"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#4389c9" stop-opacity=".42"/><stop offset="1" stop-color="#4389c9" stop-opacity="0"/></radialGradient>
+ <linearGradient id="earth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8ce4ff"/><stop offset=".45" stop-color="#2878ba"/><stop offset="1" stop-color="#142e68"/></linearGradient>
+ <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#9eacc7"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
 </defs>
 <rect width="1600" height="520" rx="28" fill="url(#bg)"/>
 <circle cx="1180" cy="250" r="300" fill="url(#glow)" filter="url(#blur)"/>
-<g fill="#fff" opacity=".8">
- <circle cx="90" cy="75" r="2"/><circle cx="230" cy="145" r="1.5"/><circle cx="390" cy="60" r="2"/><circle cx="540" cy="210" r="1.4"/><circle cx="700" cy="90" r="1.7"/><circle cx="850" cy="165" r="1.2"/><circle cx="1000" cy="70" r="2"/><circle cx="1450" cy="80" r="1.8"/><circle cx="1510" cy="360" r="1.5"/><circle cx="930" cy="420" r="1.6"/><circle cx="300" cy="410" r="1.5"/><circle cx="80" cy="330" r="1.2"/>
+<g fill="#fff">
+ <circle cx="90" cy="75" r="2"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
+ <circle cx="230" cy="145" r="1.5"><animate attributeName="opacity" values="1;.2;1" dur="3.6s" repeatCount="indefinite"/></circle>
+ <circle cx="390" cy="60" r="2"><animate attributeName="opacity" values=".3;1;.3" dur="2.2s" repeatCount="indefinite"/></circle>
+ <circle cx="540" cy="210" r="1.4"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+ <circle cx="700" cy="90" r="1.7"><animate attributeName="opacity" values=".2;1;.2" dur="3.1s" repeatCount="indefinite"/></circle>
+ <circle cx="850" cy="165" r="1.2"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" repeatCount="indefinite"/></circle>
+ <circle cx="1000" cy="70" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3.7s" repeatCount="indefinite"/></circle>
+ <circle cx="1450" cy="80" r="1.8"><animate attributeName="opacity" values="1;.25;1" dur="2.9s" repeatCount="indefinite"/></circle>
+ <circle cx="1510" cy="360" r="1.5"><animate attributeName="opacity" values=".2;1;.2" dur="3.3s" repeatCount="indefinite"/></circle>
+ <circle cx="930" cy="420" r="1.6"><animate attributeName="opacity" values="1;.2;1" dur="4.1s" repeatCount="indefinite"/></circle>
+ <circle cx="300" cy="410" r="1.5"><animate attributeName="opacity" values=".2;1;.2" dur="2.6s" repeatCount="indefinite"/></circle>
+ <circle cx="80" cy="330" r="1.2"><animate attributeName="opacity" values="1;.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
 </g>
-<g opacity=".65" stroke="#8bb9e9" fill="none"><path d="M70 260h260" stroke-width="1"/><path d="M90 270h150" stroke-width="1" opacity=".5"/><path d="M1260 105l95 0" stroke-width="1"/><path d="M1300 115l55 0" stroke-width="1" opacity=".5"/></g>
+<g opacity=".65" stroke="#8bb9e9" fill="none"><path d="M70 260h260" stroke-width="1"/><path d="M90 270h150" stroke-width="1" opacity=".5"/><path d="M1260 105h95" stroke-width="1"/><path d="M1300 115h55" stroke-width="1" opacity=".5"/></g>
 <circle cx="1280" cy="310" r="178" fill="url(#earth)" stroke="#a5e9ff" stroke-opacity=".65" stroke-width="3"/>
-<path d="M1130 225q55-65 112-30t78 3q-18 55-66 60t-55 55q-53 12-69-32zM1260 350q45-44 83-17t45 56q-48 61-112 45zM1375 205q44 16 54 57l-48 29-37-37z" fill="#8ed7b2" opacity=".72"/>
-<path d="M1110 275q-25 130 91 190" stroke="#d8f7ff" stroke-width="12" opacity=".32" fill="none"/>
+<g>
+ <path d="M1130 225q55-65 112-30t78 3q-18 55-66 60t-55 55q-53 12-69-32zM1260 350q45-44 83-17t45 56q-48 61-112 45zM1375 205q44 16 54 57l-48 29-37-37z" fill="#8ed7b2" opacity=".72"/>
+ <path d="M1110 275q-25 130 91 190" stroke="#d8f7ff" stroke-width="12" opacity=".32" fill="none"/>
+ <animateTransform attributeName="transform" type="rotate" values="-1 1280 310;1 1280 310;-1 1280 310" dur="18s" repeatCount="indefinite"/>
+</g>
 <ellipse cx="1280" cy="310" rx="198" ry="178" fill="none" stroke="#8edfff" stroke-opacity=".2" stroke-width="18"/>
 <g transform="translate(1010 250) rotate(-18)">
- <path d="M-38 20l-72 42 18 22 83-28M38 20l72 42-18 22-83-28" fill="#8798b8" stroke="#d8e2f4" stroke-width="5"/>
- <rect x="-48" y="-8" width="96" height="125" rx="40" fill="url(#suit)" stroke="#e7f0ff" stroke-width="5"/>
- <circle cy="-42" r="58" fill="url(#suit)" stroke="#e7f0ff" stroke-width="6"/>
- <ellipse cy="-43" rx="39" ry="31" fill="#152947" stroke="#79d7f4" stroke-width="5"/>
- <path d="M-25-47q25-20 50 0" stroke="#8be4ff" stroke-width="4" fill="none" opacity=".8"/>
- <rect x="-22" y="30" width="44" height="30" rx="8" fill="#263d60"/>
- <path d="M-38 78l-38 53 20 13 52-42M38 78l38 53-20 13-52-42" fill="#b8c5da" stroke="#e7f0ff" stroke-width="5"/>
+ <g>
+  <path d="M-38 20l-72 42 18 22 83-28M38 20l72 42-18 22-83-28" fill="#8798b8" stroke="#d8e2f4" stroke-width="5"/>
+  <rect x="-48" y="-8" width="96" height="125" rx="40" fill="url(#suit)" stroke="#e7f0ff" stroke-width="5"/>
+  <circle cy="-42" r="58" fill="url(#suit)" stroke="#e7f0ff" stroke-width="6"/>
+  <ellipse cy="-43" rx="39" ry="31" fill="#152947" stroke="#79d7f4" stroke-width="5"/>
+  <path d="M-25-47q25-20 50 0" stroke="#8be4ff" stroke-width="4" fill="none" opacity=".8"/>
+  <rect x="-22" y="30" width="44" height="30" rx="8" fill="#263d60"/>
+  <path d="M-38 78l-38 53 20 13 52-42M38 78l38 53-20 13-52-42" fill="#b8c5da" stroke="#e7f0ff" stroke-width="5"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -13;0 0;0 9;0 0" dur="6s" repeatCount="indefinite"/>
+ </g>
 </g>
 <g fill="#dceaff" font-family="Segoe UI,Arial,sans-serif">
  <text x="112" y="205" font-size="26" letter-spacing="7" fill="#8fc9ee">HELLO, WORLD</text>
@@ -35,4 +52,9 @@
 </g>
 <path d="M112 435h340" stroke="#6dd5ed" stroke-width="3" stroke-linecap="round" opacity=".8"/>
 <circle cx="470" cy="435" r="4" fill="#6dd5ed"/>
+<g opacity="0">
+ <path d="M0 0l80 -24" stroke="#d9f7ff" stroke-width="3" stroke-linecap="round"/>
+ <animateTransform attributeName="transform" type="translate" values="500 80;1050 390" dur="7s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.15;.2;.28;1" dur="7s" repeatCount="indefinite"/>
+</g>
 </svg>
