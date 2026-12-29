@@ -1,7 +1,7 @@
 <div align="center">
   <h1> Long Lou 👋</h1>
   <p>📍 Hà Nội, Việt Nam</p>
-  <p>Lập trình viên tự do · </p>
+  <p> </p>
   <p>Mình học bằng cách xây dựng dự án thực tế và tìm hiểu cách làm phần mềm cùng AI/Agents.</p>
 </div>
 
