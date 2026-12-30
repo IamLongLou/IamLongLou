@@ -2,7 +2,7 @@
 
 <p align="center">Chào mừng đến với thế giới diệu kỳ của toi.</p>
 
-<p align="center">💬 Chủ đề để hỏi mình ư? Hiện tại chưa có gì đặc biệt — mình vẫn đang học thêm mỗi ngày 😄</p>
+<p align="center">💬 Chủ đề để hỏi mình ư? Hiện tại chưa có gì đặc biệt — mình vẫn đang học hỏi thêm mỗi ngày 😄</p>
 
 <p align="center">
   <a href="https://github.com/IamLongLou">GitHub</a> &nbsp;·&nbsp;
