@@ -16,4 +16,3 @@
 
 
 
-<p align="center">Công nghệ mình đang tìm hiểu: <code>TypeScript</code> · <code>React</code> · <code>Tauri</code> · <code>Rust</code> · <code>Python</code> · <code>Three.js</code></p>
