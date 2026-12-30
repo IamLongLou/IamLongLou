@@ -2,13 +2,12 @@
 
 <p align="center"> Chào mừng.</p>
 
-<p align="center">💬 Chủ đề ư? Hiện tại chưa có gì đặc biệt </p>
+<p align="center"> 🎅🎄 </p>
 
 <p align="center">
   <a href="https://github.com/IamLongLou">GitHub</a> &nbsp;·&nbsp;
   <a href="https://iamlonglou.github.io/DevForge_Achify/">DevForge</a> &nbsp;·&nbsp;
-  <a href="https://iamlonglou.github.io/Happynewyear2027/">Demo cây thông 3D</a>
-</p>
+
 
 <p align="center">
   <a href="https://iamlonglou.github.io/DevForge_Achify/"><img src="https://opengraph.githubassets.com/1/IamLongLou/DevForge_Achify" width="49%" alt="Sơ đồ workspace DevForge"></a>
